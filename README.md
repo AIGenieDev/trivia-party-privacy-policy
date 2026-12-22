@@ -90,5 +90,3 @@ This Privacy Policy may be updated when the app's features or data practices cha
 App: **Trivia Party: Quiz Game**
 
 Contact email: support@silicon-genie.com
-
-Contact email: **support@silicon-genie.com**
